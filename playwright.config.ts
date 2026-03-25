@@ -1,0 +1,12 @@
+import { defineConfig } from "@playwright/test";
+
+export default defineConfig({
+  testDir: "./tests",
+  testMatch: ["**/*.test.ts"],
+  use: {
+    headless: false,
+    launchOptions: {
+      slowMo: 500,
+    },
+  },
+});
